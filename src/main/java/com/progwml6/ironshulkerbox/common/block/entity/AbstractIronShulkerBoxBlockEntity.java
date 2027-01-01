@@ -234,7 +234,7 @@ public abstract class AbstractIronShulkerBoxBlockEntity extends RandomizableCont
    */
   @Override
   public boolean canPlaceItemThroughFace(int pIndex, ItemStack pItemStack, @Nullable Direction pDirection) {
-    return !(Block.byItem(pItemStack.getItem()) instanceof ShulkerBoxBlock) || !(Block.byItem(pItemStack.getItem()) instanceof AbstractIronShulkerBoxBlock);
+    return !(Block.byItem(pItemStack.getItem()) instanceof ShulkerBoxBlock) && !(Block.byItem(pItemStack.getItem()) instanceof AbstractIronShulkerBoxBlock);
   }
 
   /**
